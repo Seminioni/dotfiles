@@ -1,4 +1,0 @@
-auto_sync = false
-update_check = false
-style = "compact"
-history_filter = ["^(n?vim|v)( |$)"]
